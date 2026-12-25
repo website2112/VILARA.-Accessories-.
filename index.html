@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>   VILARA. Accessories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Alexandria:wght@300;500;700&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<meta name="description" content="VILARA براند إكسسوارات ستانلس مطلي لونه ثابت. سلاسل وخواتم وأساور وحلقان بتصميمات شيك، اطلبي أونلاين والدفع عند الاستلام والتوصيل لكل محافظات مصر.">
+<meta name="keywords" content="اكسسوارات, ستانلس مطلي, سلاسل, خواتم, اساور, حلقان, VILARA, اكسسوارات بناتي">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1a1a1a">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="VILARA | إكسسوارات ستانلس مطلي">
+<meta property="og:description" content="سلاسل وخواتم وأساور لونها ثابت، اطلبي على واتساب والدفع عند الاستلام.">
+<meta property="og:image" content="https://username.github.io/vilara/cover.jpg">
+<meta property="og:url" content="https://username.github.io/vilara/">
+<meta property="og:locale" content="ar_EG">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VILARA | إكسسوارات ستانلس مطلي">
+<meta name="twitter:description" content="سلاسل وخواتم وأساور لونها ثابت، اطلبي على واتساب والدفع عند الاستلام.">
+<meta name="twitter:image" content="https://username.github.io/vilara/cover.jpg">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c2b24;
+      --card: #123a31;
+      --ink: #f3ead7;
+      --plum: #d9bc7a;
+      --on: #0c2b24;
+      --gold: #d9bc7a;
+      --soft: #2c5a4c
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: Alexandria, Tahoma, sans-serif;
+      font-weight: 300;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8
+    }
+
+    h1,
+    h2,
+    .logo {
+      font-family: Amiri, serif;
+      line-height: 1.4
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    .wrap {
+      width: min(1100px, 92%);
+      margin: auto
+    }
+      .wrap a:hover {
+        color: #f5eeef;
+   
+      }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--soft);
+      z-index: 5
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      gap: 12px
+    }
+
+    .logo {
+      font-size: 2rem;
+      color: var(--plum)
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none
+    }
+
+    button,
+    .btn {
+      font: 500 .95rem Alexandria, Tahoma, sans-serif;
+      background: var(--plum);
+      color: var(--on);
+      border: 0;
+      border-radius: 0;
+      padding: 10px 26px;
+      cursor: pointer;
+      display: inline-block;
+      border-radius: 20px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px
+    }
+
+    .hero {
+      text-align: center;
+      padding: 30px 0 70px
+    }
+
+    .necklace {
+      width: 100%;
+      max-width: 700px;
+      display: block;
+      margin: auto
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4.5rem);
+      color: var(--plum)
+    }
+
+    .hero p {
+      max-width: 480px;
+      margin: 8px auto 24px
+    }
+
+    h2 {
+      font-size: 2.3rem;
+      margin-bottom: 18px
+    }
+
+    section {
+      padding: 40px 0
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px
+    }
+
+    .filters button {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--plum)
+    }
+
+    .filters button[aria-pressed=true] {
+      background: var(--plum);
+      color: var(--on)
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+      border-radius: 0px;
+    }
+     
+
+
+
+    .item {
+    
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+ 
+}
+.item button {
+  margin-top: auto;
+}
+    
+
+    .pic {
+      aspect-ratio: 4/5;
+      background: var(--card);
+      clip-path: polygon(18% 0, 82% 0, 100% 14%, 100% 86%, 82% 100%, 18% 100%, 0 86%, 0 14%);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-size: 5rem;
+      margin-bottom: 10px
+    }
+
+    .pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .price {
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 8px
+    }
+
+    #cart {
+      background: var(--card);
+      border: 1px solid var(--gold);
+      outline: 1px solid var(--gold);
+      outline-offset: -8px;
+      padding: 30px;
+      text-align: center;
+      border-radius: 30px;
+    }
+    #cart p{
+      margin-bottom: 15px;
+    }
+
+    .gem {
+      width: min(220px, 60%);
+      display: block;
+      margin: 0 auto 14px
+    }
+
+    #list {
+      list-style: none;
+      margin-bottom: 14px
+    }
+
+    #list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--soft);
+      padding: 8px 0;
+      gap: 10px
+    }
+
+    #list button {
+      background: transparent;
+      color: var(--plum);
+      padding: 4px 8px
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      border-top: 1px solid var(--soft);
+      margin-top: 10px;
+      border-radius: 500px;
+      margin-bottom: 10px;
+      
+    }
+    footer a img{
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0 20px;
+      text-decoration: none;
+    
+    }
+     footer p{
+      margin-bottom: 20px;
+     }
+
+    @media(max-width:600px) {
+      nav ul {
+        display: none
+      }
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      align-items: center;
+      gap: 40px;
+      min-height: 85vh;
+      text-align: start;
+      padding: 50px 0
+    }
+
+    .hero p {
+      margin: 12px 0 28px;
+      font-size: 1.15rem
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5.5rem)
+    }
+
+    .gem {
+      width: min(340px, 75%);
+      margin: auto
+    }
+
+    section {
+      padding: 80px 0
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 34px
+    }
+
+    .filters {
+      justify-content: center
+    }
+  
+
+    .cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px
+    }
+
+    .box {
+      border: 1px solid var(--gold);
+      outline: 1px solid var(--gold);
+      outline-offset: -8px;
+      padding: 44px 28px;
+      text-align: center
+    }
+
+    .box h3 {
+      font: 700 1.7rem Amiri, serif;
+      color: var(--gold)
+    }
+
+    .band {
+      background: var(--card);
+      border-block: 1px solid var(--gold);
+      text-align: center;
+      padding: 90px 20px
+    }
+
+    .band p {
+      max-width: 520px;
+      margin: 0 auto 24px
+    }
+
+    details {
+      border-bottom: 1px solid var(--soft);
+      padding: 18px 0;
+      max-width: 720px;
+      margin: auto
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 500
+    }
+
+    @media(max-width:700px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center
+      }
+
+      .gem {
+        order: -1;
+        width: 190px
+      }
+     
+      
+      
+    }
+    .aa a{
+  border:2px solid #a74e5b;
+  border-radius:30px;
+  padding:8px 18px;
+  transition:.3s;
+}
+.aa a:hover{
+  background:#903644;
+  color:#fff;
+}
+
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="logo brand"  href="https://www.tiktok.com/@velara.ex"> VILARA. </a>
+      <ul class="aa">
+        <li><a href="#collections">المجموعات</a></li>
+        <li><a href="#shop">المنتجات</a></li>
+        <li><a href="#about">عن <span class="brand"> VILARA. Accessories </span></a></li> 
+        <li><a href="#contact">تواصلي معنا</a></li>
+      </ul>
+      <a class="btn" href="#cart">السلة (<span id="count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+ 
+<svg class="gem" viewBox="0 0 200 200" aria-hidden="true">
+  <defs>
+    <clipPath id="squareClip">
+      <rect x="10" y="10" width="180" height="180" rx="16" />
+    </clipPath>
+  </defs>
+
+  <image href="صور/لوجووو.jpeg" x="10" y="10" width="180" height="180"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#squareClip)" />
+
+  <rect x="10" y="10" width="180" height="180" rx="16"
+        fill="none" stroke="var(--gold)" stroke-width="2" />
+</svg>
+<h1>لمسه صغيره تكمل طلنك</h1>
+
+<a class="btn" href="#shop"> شوف المنتاجات</a>
+
+</div>
+  
+    <section id="collections">
+      <h2>مجموعاتنا</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>كل يوم</h3>
+          <p>قطع جديده  ناعمة وخفيفة  .</p>
+        </div>
+        <div class="box">
+          <h3>الجوده</h3>
+          <p>لمعة واضحة تليق بالمناسبات.</p>
+        </div>
+        <div class="box">
+          <h3>طله مميزه</h3>
+          <p>أطقم متناسقة ليوم مميز.</p>
+        </div>
+      </div>
+    </section>
+
+ <section id="about">
+      <h2>عن <span class="brand">لولي</span></h2>
+      <p>    هو براند إكسسوارات نسائية يقدّم تشكيلة من الحلق والسلاسل والأساور والأطقم، بتصميمات تتراوح بين 
+        الطابع الذهبي الهادئ واللمسات العصرية. كل القطع في التشكيلة مصنوعة من الاستانلس ستيل، ومختارة 
+        لتكون مناسبة للاستخدام اليومي. ويعرض البراند كل قطعة بشكل واضح: صورة، واسم، ووصف قصير، وسعر معلن </p> 
+    </section>
+    
+    <section id="shop">
+      <h2>المنتجات</h2>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+
+    <section id="cart">
+      <h2>سلتك</h2>
+      <ul id="list"></ul>
+      <p>الإجمالي: <strong id="total">0</strong> جنيه</p>
+      <button id="order">اطلبي على واتساب</button>
+      <p id="msg" role="status"></p>
+    </section>
+
+   
+    <section>
+      <h2>أسئلة بتتكرر</h2>
+      <details>
+        <summary>إزاي أطلب؟</summary>
+        <p>ضيفي المنتجات للسلة واضغطي "اطلبي على واتساب".</p>
+      </details>
+
+        <details>
+        <summary>    هل الشحن جميع المحافظات  ؟ </summary>
+        <p>        ايوا الشحن ف جميع محافظات مصر .</p>
+      </details>
+
+      <details>
+        <summary>  في تغليف هدايا ؟ </summary>
+        <p>   ايوا كل طلب بيوصلك في علبه شيك جاهزه للاهداء .</p>
+      </details>
+
+      <details>
+        <summary>  ينفع اغير العنوان ؟ </summary>
+        <p>   ينفع طول ماالطلب لسه مطلعش للشحن .</p>
+      </details>
+
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p class="logo brand">لولي</p>
+    <p>    تابع صفاحتنا علي مواقع التواصل الاجتماعي  </p>
+    
+  <a href="https://www.instagram.com/velara293" target="_blank" rel="noopener">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" alt="إنستجرام">
+     </a>
+ 
+    
+      <a href="https://whatsapp.com/channel/0029VbAOECDHgZWc3kH6i73n" target="_blank" rel="noopener">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" alt="whatsapp">
+  </a>
+
+    <a href="https://www.tiktok.com/@velara.ex" target="_blank" rel="noopener" >
+    <img src="https://cdn.simpleicons.org/tiktok/000000" width="32" alt="tiktok">
+  
+  </a>
+
+  <p style="text-align:center;font-size:15px;color:#464343;margin-top:40px">
+  جميع الحقوق محفوظة © <span id="year"></span> VILARA. Accessories
+  <br>
+  تم انشاء الموقع بواسطة <a href="https://wa.me/201115095402" target="_blank" rel="noopener" style="color:#140f0f;text-decoration:none;font-weight:bold">عبد الرحمن احمد</a>
+</p>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+  </footer>
+
+  <script>
+    // ===== كل التعديلات من هنا =====
+    const BRAND = "VILARA. Accessories ";
+    const HEADLINE = "لمسة صغيرة تكمّل طلّتك";
+    const COLORS = {
+      bg: "#EDD8C3",    // لون الخلفية
+      card: "#F7EBDD",  // لون الكروت
+      ink: "#3D2A2A",   // لون الكلام
+      gold: "#601420",   // لون الأزرار والزخارف
+    }
+    const WHATSAPP = "201131604543"; // رقمك بكود الدولة من غير +
+    // img: حطي اسم ملف الصورة أو رابطها، ولو فاضي هيظهر الإيموجي
+    const products = [
+
+
+      { name: "  طقم سلاسل بثلاث طبقات  ", cat: "أطقم", price: 250, icon: "💎", img: "صور/طقم 1.jpeg" },
+      { name: " طقم من اربع اساور ذهبيه", cat: "أطقم", price:300 , icon: "👑", img: "صور/طقم 2.jpeg" },
+      { name: " طقم من ثلاث قطع", cat: "أطقم", price: 250, icon: "👑", img: "صور/طقم 3.jpeg" },
+      { name: "طقم ساعه واساور ", cat: "أطقم", price: 350, icon: "👑", img: "صور/طقم 4.jpeg" },
+      { name: " طقم ساعه وسلاسل", cat: "أطقم", price: 280, icon: "👑", img: "صور/طقم 5.jpeg" },
+      { name: " طقم من ارع اساور", cat: "أطقم", price: 180, icon: "👑", img: "صور/طقم 6.jpeg" },
+      { name: " طقم من سلسلتين ذهبيتين", cat: "أطقم", price: 220, icon: "👑", img: "صور/طقم 7.jpeg" },
+      { name: " طقم من ثلاث اساور بلون فضي", cat: "أطقم", price: 230, icon: "👑", img: "صور/طقم 8.jpeg" },
+
+
+      { name: "سلسله ذهبيه رفيعه     ", cat: "سلاسل", price: 160, icon: "📿", img: "صور/سلسله 1.jpeg " },
+      { name: " سلسله ذهبيه افقيه ", cat: "سلاسل", price: 190, icon: "💛", img: "صور/سلسله 2.jpeg "  },
+      { name: "  سلسله ذهبيه رفيعه", cat: "سلاسل", price: 100, icon: "💛", img: " صور/سلسله 3.jpeg" },
+      { name: " سلسله ذهبيه طويله ", cat: "سلاسل", price: 150, icon: "💛", img: "صور/سلسله 4.jpeg " },
+      { name: " سلسله ذهبيه رفيعه ", cat: "سلاسل", price: 130, icon: "💛", img: "صور/سلسله 5.jpeg " },
+      { name: " سلسله ذهبيه رفيعه ", cat: "سلاسل", price: 155, icon: "💛", img: "صور/سلسله 6.jpeg " },
+      { name: " سلسله باقة زهور ", cat: "سلاسل", price: 140, icon: "💛", img: "صور/سلسله 7.jpeg " },
+      { name: "  سلسلتان تباعان معا", cat: "سلاسل", price: 150, icon: "💛", img: "صور/قطعتين سلسله 8.jpeg " },
+      { name: " سلسله ذهبيه رفيعه ", cat: "سلاسل", price: 130, icon: "💛", img: "صور/سلسله9.jpeg " },
+
+
+      { name: " حلق باطار ذهبي", cat: "حلقان", price: 140, icon: "🦋", img: " صور/حلق 1.jpeg" },
+      { name: " حلق نجمة البحر", cat: "حلقان", price: 110, icon: "🌸", img: "صور/حلق2.jpeg " },
+      { name: " حلق ذهبي علي شكل نجمه", cat: "حلقان", price: 100, icon: "🌸", img: "صور/حلق3.jpeg " },
+      { name: "حلق حلقه بدلايه مستطيله ", cat: "حلقان", price: 110, icon: "🌸", img: "صور/حلق 4.jpeg " },
+      { name: " حلق نصف حلقه عريض", cat: "حلقان", price: 120, icon: "🌸", img: "صور/حلق 5.jpeg " },
+      { name: " حلق ذهبي ملتف", cat: "حلقان", price: 120, icon: "🌸", img: " صور/حلق 6.jpeg" },
+      { name: " حلق حلقه بدلاية اوراق", cat: "حلقان", price: 100, icon: "🌸", img: "صور/حلق7.jpeg " },
+
+
+      { name: " انسيال ذهبيان يباعان معا", cat: "انسيال ", price: 150, icon: "✨", img: "صور/انسيال 1.jpeg" },
+      { name: " انسيال ذهبي باحجار ورديه", cat: "انسيال ", price: 130, icon: "✨", img: "صور/انسيال 2.jpeg" },
+      { name: " طقم انسيال وسلسله", cat: "انسيال ", price: 220, icon: "✨", img: "صور/انسيال 3.jpeg" },
+      { name: " انسيال ذهبي من سلسلة حلقات", cat: "انسيال ", price: 150, icon: "✨", img: "صور/انسيال 4.jpeg" },
+      { name: " انسيال قطعتان يباعان معا", cat: "انسيال ", price: 180, icon: "✨", img: "صور/انسيال 5.jpeg" },
+
+
+      { name: " خاتم قطعتان يباعان معا", cat: "خواتم", price: 190, icon: "💍", img: "صور/قطعتين خاتم 1.jpeg" },
+      { name: " خاتم ذهبي علي شكل بجعه", cat: "خواتم", price: 85, icon: "💍", img: "صور/خاتم 2.jpeg" },
+      { name: "خاتم ذهبي بوجه مستطيل ", cat: "خواتم", price: 80, icon: "💍", img: "صور/خاتم 3.jpeg" },
+      { name: "خاتم قطعتان يباعان معا ", cat: "خواتم", price: 150, icon: "💍", img: "صور/قطعتين خاتم 4.jpeg" },
+      { name: " خواتم حجر اخضر", cat: "خواتم", price: 90, icon: "💍", img: "صور/خواتم5 .jpeg" },
+      { name: " خاتم ذهبي بحجر شفاف", cat: "خواتم", price: 60, icon: "💍", img: "صور/خاتم 6.jpeg" },
+
+
+      { name: "هاند بتصميم شبكي ", cat: "هاند ", price: 150, icon: "👑", img: "صور/هاند 1.jpeg" }, 
+      { name: " هاند بدلايه مستطيله", cat: "هاند ", price: 100, icon: "👑", img: "صور/هاند 2.jpeg" },  
+      { name: " هاند رفيع بحبات", cat: "هاند ", price: 110, icon: "👑", img: "صور/هاند 3.jpeg" },  
+      { name: " هاند اقراص مسطحه", cat: "هاند ", price: 130, icon: "👑", img: "صور/هاند 4.jpeg" },  
+      { name: " هاند رفيع حول الرسغ", cat: "هاند ", price: 170, icon: "👑", img: "صور/هاند 5.jpeg" }    
+  ]
+    // ========================
+    const $ = id => document.getElementById(id);
+    const root = document.documentElement.style;
+    Object.entries(COLORS).forEach(([k, v]) => root.setProperty("--" + k, v));
+    root.setProperty("--plum", COLORS.gold);
+    root.setProperty("--on", COLORS.bg);
+    document.title = BRAND + " | إكسسوارات حريمي";
+    document.querySelectorAll(".brand").forEach(e => e.textContent = BRAND);
+    document.querySelector("h1").textContent = HEADLINE;
+    const cart = {};
+
+    function show(cat) {
+      $("grid").innerHTML = products.map((p, i) => cat !== "الكل" && p.cat !== cat ? "" : `
+    <article class="item">
+      <div class="pic">${p.img ? `<img src="${p.img}" alt="${p.name}">` : p.icon}</div>
+      <h3>${p.name}</h3>
+      <p class="price">${p.price} جنيه</p>
+      <button onclick="add(${i},1)">اضافه للسله</button>
+    </article>`).join("");
+      [...$("filters").children].forEach(b => b.setAttribute("aria-pressed", b.textContent === cat));
+    }
+
+    function add(i, n) {
+      cart[i] = (cart[i] || 0) + n;
+      if (cart[i] <= 0) delete cart[i];
+      draw();
+    }
+
+    function draw() {
+      let total = 0, count = 0;
+      $("list").innerHTML = Object.entries(cart).map(([i, q]) => {
+        const p = products[i];
+        total += p.price * q; count += q;
+        return `<li><span>${p.name} × ${q}</span><span>${p.price * q} جنيه
+      <button onclick="add(${i},1)" aria-label="زيادة">+</button>
+      <button onclick="add(${i},-1)" aria-label="تقليل">−</button></span></li>`;
+      }).join("") || "<li>السلة فاضية، اختاري حاجة تعجبك.</li>";
+      $("total").textContent = total;
+      $("count").textContent = count;
+      $("msg").textContent = "";
+    }
+
+    ["الكل", ...new Set(products.map(p => p.cat))].forEach(c => {
+      const b = document.createElement("button");
+      b.textContent = c;
+      b.onclick = () => show(c);
+      $("filters").append(b);
+    });
+
+    $("order").onclick = () => {
+      const items = Object.entries(cart);
+      if (!items.length) { $("msg").textContent = "ضيفي منتج للسلة الأول."; return; }
+      const text = "السلام عليكم ، عايزة أطلب:\n" +
+        items.map(([i, q]) => `- ${products[i].name} × ${q}`).join("\n") +
+        `\nالإجمالي: ${$("total").textContent} جنيه`;
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
+    };
+
+    show("الكل");
+    draw();
+  </script>
+</body>
+
+</html>
